@@ -439,7 +439,7 @@ const cards=[],search=document.getElementById('search');
 
   try{
     const response=await fetch(
-      SUPABASE_URL+'/rest/v1/products?select=*&order=created_at.asc',
+      SUPABASE_URL+'/rest/v1/products?select=*&order=created_at.desc',
       {
         headers:{
           apikey:SUPABASE_KEY
